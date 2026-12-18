@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="9.6" viewBox="0 0 16 9.6">
+    <defs>
+        <style>
+            .cls-1{fill:#707070}
+        </style>
+    </defs>
+    <g id="keyboard" transform="translate(0 -109.633)">
+        <g id="Grupo_313" data-name="Grupo 313" transform="translate(0 109.633)">
+            <path id="Trazado_83" d="M15.687 109.946a1.028 1.028 0 0 0-.754-.313H1.067a1.028 1.028 0 0 0-.754.313A1.028 1.028 0 0 0 0 110.7v7.467a1.028 1.028 0 0 0 .313.754 1.028 1.028 0 0 0 .754.313h13.866A1.067 1.067 0 0 0 16 118.166V110.7a1.028 1.028 0 0 0-.313-.754zm-.754 8.221H1.067V110.7h13.866z" class="cls-1" data-name="Trazado 83" transform="translate(0 -109.633)"/>
+            <path id="Trazado_84" d="M73.222 329.968h.8a.118.118 0 0 0 .133-.133v-.8a.118.118 0 0 0-.133-.133h-.8a.118.118 0 0 0-.133.133v.8a.118.118 0 0 0 .133.133z" class="cls-1" data-name="Trazado 84" transform="translate(-70.956 -322.501)"/>
+            <path id="Trazado_85" d="M73.222 256.879h1.867a.118.118 0 0 0 .133-.133v-.8a.118.118 0 0 0-.133-.133h-1.867a.118.118 0 0 0-.133.133v.8a.118.118 0 0 0 .133.133z" class="cls-1" data-name="Trazado 85" transform="translate(-70.956 -251.545)"/>
+            <path id="Trazado_86" d="M73.222 183.789h.8a.118.118 0 0 0 .133-.133v-.8a.118.118 0 0 0-.133-.133h-.8a.118.118 0 0 0-.133.133v.8a.118.118 0 0 0 .133.133z" class="cls-1" data-name="Trazado 86" transform="translate(-70.956 -180.589)"/>
+            <path id="Trazado_87" d="M153.514 328.9h-7.2a.118.118 0 0 0-.133.133v.8a.118.118 0 0 0 .133.133h7.2a.118.118 0 0 0 .133-.133v-.8a.118.118 0 0 0-.133-.133z" class="cls-1" data-name="Trazado 87" transform="translate(-141.914 -322.503)"/>
+            <path id="Trazado_88" d="M182.725 256.745a.118.118 0 0 0 .133.133h.8a.118.118 0 0 0 .133-.133v-.8a.118.118 0 0 0-.133-.133h-.8a.118.118 0 0 0-.133.133z" class="cls-1" data-name="Trazado 88" transform="translate(-177.392 -251.545)"/>
+            <path id="Trazado_89" d="M146.314 183.789h.8a.118.118 0 0 0 .133-.133v-.8a.118.118 0 0 0-.133-.133h-.8a.118.118 0 0 0-.133.133v.8a.118.118 0 0 0 .133.133z" class="cls-1" data-name="Trazado 89" transform="translate(-141.914 -180.589)"/>
+            <path id="Trazado_90" d="M255.813 256.745a.118.118 0 0 0 .133.133h.8a.118.118 0 0 0 .133-.133v-.8a.118.118 0 0 0-.133-.133h-.8a.118.118 0 0 0-.133.133z" class="cls-1" data-name="Trazado 90" transform="translate(-248.346 -251.545)"/>
+            <path id="Trazado_91" d="M219.4 183.789h.8a.118.118 0 0 0 .133-.133v-.8a.118.118 0 0 0-.133-.133h-.8a.118.118 0 0 0-.133.133v.8a.118.118 0 0 0 .133.133z" class="cls-1" data-name="Trazado 91" transform="translate(-212.867 -180.589)"/>
+            <path id="Trazado_92" d="M328.9 256.745a.118.118 0 0 0 .133.133h.8a.118.118 0 0 0 .133-.133v-.8a.118.118 0 0 0-.133-.133h-.8a.118.118 0 0 0-.133.133z" class="cls-1" data-name="Trazado 92" transform="translate(-319.304 -251.545)"/>
+            <path id="Trazado_93" d="M439.47 328.9h-.8a.118.118 0 0 0-.133.133v.8a.118.118 0 0 0 .133.133h.8a.118.118 0 0 0 .133-.133v-.8a.118.118 0 0 0-.133-.133z" class="cls-1" data-name="Trazado 93" transform="translate(-425.737 -322.503)"/>
+            <path id="Trazado_94" d="M292.5 183.789h.8a.118.118 0 0 0 .133-.133v-.8a.118.118 0 0 0-.133-.133h-.8a.118.118 0 0 0-.133.133v.8a.118.118 0 0 0 .133.133z" class="cls-1" data-name="Trazado 94" transform="translate(-283.83 -180.589)"/>
+            <path id="Trazado_95" d="M365.579 183.789h.8a.118.118 0 0 0 .133-.133v-.8a.118.118 0 0 0-.133-.133h-.8a.118.118 0 0 0-.133.133v.8a.118.118 0 0 0 .133.133z" class="cls-1" data-name="Trazado 95" transform="translate(-354.779 -180.589)"/>
+            <path id="Trazado_96" d="M401.991 185.789a.118.118 0 0 0 .133.133h1.867a.118.118 0 0 0 .133-.133v-2.933a.118.118 0 0 0-.133-.133h-.8a.118.118 0 0 0-.133.133v2h-.933a.118.118 0 0 0-.133.133v.8z" class="cls-1" data-name="Trazado 96" transform="translate(-390.258 -180.589)"/>
+        </g>
+    </g>
+</svg>

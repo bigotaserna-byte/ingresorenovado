@@ -1,0 +1,373 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Mulish:wght@500;600;700;800;900&display=swap');
+@import url('https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css');
+@import url('https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.7.2/animate.min.css');
+
+/* 
+   FINAL REFINEMENT V5:
+   - Responsive Fix: Added !important to mobile padding to override desktop styles
+   - Mobile Centering: Changed mobile layout to min-height: 100vh and justify-content: center
+*/
+
+html, body {
+    height: 100%;
+    margin: 0;
+    overflow-y: auto !important;
+    font-family: 'Nunito Sans', sans-serif;
+}
+
+app-root, app-unlogged, .row {
+    height: 100%;
+}
+
+.row {
+    display: flex;
+    height: 100vh;
+    margin: 0;
+}
+
+/* --- LEFT COLUMN (FORM) --- */
+.col-md-6:first-child {
+    height: 100%;
+    min-height: 700px; 
+    display: flex;
+    flex-direction: column;
+    justify-content: center; 
+    align-items: center;
+    padding-top: 80px !important; 
+    padding-bottom: 30px;
+    position: relative;
+    background-color: #fff;
+}
+
+/* THE FORM WRAPPER */
+.general, .login.activar-usuario {
+    width: 100%;
+    max-width: 340px;
+    margin: 0 auto;
+    padding: 10px;
+    transform: none;
+}
+
+/* LOGO */
+.logoBank {
+    width: 135px;
+    margin-bottom: 20px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 0;
+}
+
+/* TITLE */
+h3.text-black {
+    font-family: 'Mulish', sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    color: #000 !important;
+    margin-bottom: 18px;
+    line-height: 1.2;
+    text-align: left;
+}
+
+h3.text-black strong {
+    font-weight: 800;
+    color: #000;
+}
+
+/* --- INPUT FIELDS (Fixed Alignment) --- */
+.mat-form-field {
+    display: block;
+    width: 100%;
+    margin-bottom: 14px;
+}
+
+.mat-form-field-wrapper {
+    padding-bottom: 0;
+}
+
+/* Input Container */
+.mat-form-field-flex {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 42px;
+    background-color: #fff;
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+    padding: 0 12px;
+    transition: all 0.2s;
+    position: relative;
+}
+
+.mat-form-field.mat-focused .mat-form-field-flex {
+    border-color: #002a54;
+    box-shadow: 0 0 0 1px #002a54;
+    outline: 0;
+}
+
+/* Fix Angular Material's internal wrapper */
+.mat-form-field-infix {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    padding: 0;
+    border: 0;
+    position: relative;
+}
+
+/* Input Element */
+.mat-input-element {
+    border: none;
+    background: none;
+    outline: none;
+    width: 100%;
+    height: 100%;
+    font-size: 14px;
+    color: #333;
+    padding: 0;
+    margin: 0;
+    line-height: normal;
+}
+
+/* Labels/Placeholders - PURE CENTERING */
+.mat-form-field-label-wrapper {
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    display: flex;
+    align-items: center;
+    z-index: 1;
+}
+
+.mat-form-field-label {
+    color: #6c757d;
+    font-size: 14px;
+    font-weight: 400;
+    margin: 0;
+    margin-left: 0;
+    line-height: 1;
+    position: relative;
+    top: 1px;
+}
+
+.mat-form-field.mat-focused .mat-form-field-label,
+.mat-form-field.mat-form-field-should-float .mat-form-field-label {
+    display: none;
+}
+
+.mat-form-field-outline,
+.mat-form-field-outline-start,
+.mat-form-field-outline-gap,
+.mat-form-field-outline-end {
+    display: none !important;
+}
+
+/* --- CHECKBOX --- */
+.form-group.mb-1 {
+    margin-bottom: 18px !important;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 13px;
+    color: #666;
+}
+
+/* --- BUTTONS --- */
+.btn-primary, button.mat-primary {
+    background-color: #002a54 !important;
+    border-color: #002a54 !important;
+    border-radius: 50px !important;
+    color: #fff !important;
+    font-weight: 700;
+    width: 100%;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.btn-primary:hover {
+    background-color: #001f3f !important;
+}
+
+.btn-outline-primary {
+    background-color: #fff !important;
+    border: 1px solid #002a54 !important;
+    color: #002a54 !important;
+    border-radius: 50px !important;
+    width: 100%;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    margin-top: 12px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.btn-outline-primary:hover {
+    background-color: #f8f9fa !important;
+}
+
+/* --- BOTTOM LINKS ALIGNMENT --- */
+.d-none.d-xl-flex.justify-content-center.flex-wrap.mt-32 {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    justify-content: center !important;
+    width: 100%;
+    margin-top: 20px !important;
+}
+
+.form-recover-user, .form-recover-password {
+    display: flex;
+    align-items: center;
+    margin: 0 12px;
+}
+
+.form-recover-user.mt-3 {
+    flex-basis: 100%;
+    justify-content: center;
+    margin-top: 12px !important;
+    margin-left: 0;
+    margin-right: 0;
+}
+
+svg-icon {
+    display: inline-block;
+    width: 13px;
+    height: 13px;
+    margin-right: 5px;
+}
+
+svg-icon svg {
+    width: 100% !important;
+    height: 100% !important;
+    fill: #666 !important;
+}
+
+.cls-1 {
+    fill: #666 !important;
+}
+
+.text-black.text-size-2 {
+    color: #555 !important;
+    font-size: 13px;
+    text-decoration: none;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.reminder {
+    font-size: 10px;
+    color: #999;
+    text-align: center;
+    margin-top: 25px;
+    line-height: 1.4;
+    max-width: 300px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-bottom: 20px;
+}
+
+/* --- RIGHT COLUMN (BANNER) --- */
+.col-md-6:last-child {
+    height: 100vh;
+    padding: 0 !important;
+    position: fixed;
+    right: 0;
+    top: 0;
+    width: 50%;
+    overflow: hidden;
+}
+
+app-login-side-panel {
+    display: block;
+    height: 100%;
+    width: 100%;
+}
+
+.bg-blue {
+    position: relative !important;
+    width: 100% !important;
+    height: 100% !important;
+    background-color: #fff;
+}
+
+.bg-blue .background {
+    background-image: url('https://bee3.redlink.com.ar/assets/entidades/bse2/images/background_bse.jpg') !important;
+    background-size: cover !important;
+    background-position: center center !important;
+    background-repeat: no-repeat !important;
+    width: 100% !important;
+    height: 100% !important;
+    position: absolute !important;
+    top: 0;
+    left: 0;
+    z-index: 0;
+}
+
+.bg-blue .title {
+    position: absolute;
+    top: 15%;
+    left: 8%;
+    width: 70%;
+    z-index: 10;
+}
+
+.textLoginTitle {
+    font-family: 'Mulish', sans-serif;
+    font-weight: 800 !important;
+    color: #000 !important;
+    font-size: 2rem !important;
+    line-height: 1.2;
+    display: block !important;
+}
+
+/* --- RESPONSIVE --- */
+@media (max-width: 768px) {
+    html, body {
+        overflow-y: auto;
+    }
+    
+    .row {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .col-md-6:first-child {
+        width: 100%;
+        height: auto;
+        min-height: 100vh !important; /* Force full height */
+        padding: 20px !important; /* Override desktop padding */
+        justify-content: center !important; /* Center vertically */
+    }
+    
+    .general, .login.activar-usuario {
+        margin-top: 0;
+        padding: 0;
+    }
+
+    .col-md-6:last-child {
+        display: none !important;
+    }
+    
+    .d-none.d-xl-flex {
+        display: none !important;
+    }
+    
+    .d-flex.d-xl-none {
+        display: flex !important;
+        flex-direction: column !important;
+    }
+}
